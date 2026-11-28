@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+httpx
+piper-tts==1.2.0
